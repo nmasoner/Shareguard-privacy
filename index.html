@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Workspace Share Button Blocker</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --ink: #1a1a1a;
+      --muted: #6b6b6b;
+      --accent: #1a56db;
+      --rule: #e2e0d8;
+      --tag-bg: #eef2ff;
+      --tag-text: #1a56db;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 3rem 1.25rem 5rem;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .eyebrow {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .meta {
+      margin-top: 0.85rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-family: 'IBM Plex Sans', sans-serif;
+      font-weight: 500;
+      font-size: 1rem;
+      margin-bottom: 0.6rem;
+      color: var(--ink);
+    }
+
+    p {
+      font-size: 0.92rem;
+      color: #333;
+      line-height: 1.75;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.75rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 3px;
+      letter-spacing: 0.03em;
+    }
+
+    .contact-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s;
+    }
+
+    .contact-link:hover {
+      border-color: var(--accent);
+    }
+
+    .no-collect {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      color: #15803d;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.3rem 0.7rem;
+      border-radius: 3px;
+      margin-top: 0.6rem;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--rule);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <p class="eyebrow">Chrome Extension · Walker Learning</p>
+      <h1>Privacy Policy<br/>Workspace Share Button Blocker</h1>
+      <p class="meta">Effective date: June 4, 2026</p>
+    </header>
+
+    <div class="section">
+      <p class="section-label">Overview</p>
+      <h2>What this extension does</h2>
+      <p>This extension enforces organizational policies within Google Docs and Google Slides for student users by disabling certain sharing, publishing, and external access controls at the interface level.</p>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Data Collection</p>
+      <h2>No data is collected</h2>
+      <p>This extension does not collect, store, or transmit any personal or user data of any kind.</p>
+      <div class="no-collect">
+        <span>✓</span> Zero data collection
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Data Usage</p>
+      <h2>Local operation only</h2>
+      <p>The extension operates entirely within the user's browser. It only modifies the user interface of Google Docs and Google Slides to disable certain features — no data is read, accessed, or processed beyond what is necessary to render those interface changes.</p>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Third-Party Services</p>
+      <h2>No external services</h2>
+      <p>This extension does not use any third-party services, analytics tools, tracking systems, or external APIs.</p>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Permissions</p>
+      <h2>Why permissions are requested</h2>
+      <p>The permissions requested by this extension are used strictly to enforce interface-level restrictions within Google Docs and Google Slides. They do not involve access to, reading of, or storage of any user data or document content.</p>
+      <div class="badge-row">
+        <span class="badge">host permissions</span>
+        <span class="badge">google docs</span>
+        <span class="badge">google slides</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Policy Updates</p>
+      <h2>Changes to this policy</h2>
+      <p>This privacy policy may be updated if the functionality of the extension changes. The effective date at the top of this page will reflect the most recent revision.</p>
+    </div>
+
+    <div class="section">
+      <p class="section-label">Contact</p>
+      <h2>Questions or concerns</h2>
+      <p>For questions about this privacy policy, please contact:<br/>
+        <a class="contact-link" href="mailto:nmasoner@walkercares.org">nmasoner@walkercares.org</a>
+      </p>
+    </div>
+
+    <footer>
+      <span>Workspace Share Button Blocker</span>
+      <span>Walker Learning · walkerlearning.org</span>
+    </footer>
+
+  </div>
+</body>
+</html>
